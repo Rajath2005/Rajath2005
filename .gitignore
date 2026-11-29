@@ -1,0 +1,6 @@
+scripts/fonts/*
+!scripts/fonts/.gitkeep
+__pycache__/
+.playwright-mcp/
+*.wav
+.claude/
