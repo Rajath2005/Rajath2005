@@ -1,5 +1,0 @@
-{
-  "enabledPlugins": {
-    "stripe@anthropic-plugin-directory": true
-  }
-}

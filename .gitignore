@@ -3,3 +3,4 @@ scripts/fonts/*
 __pycache__/
 .playwright-mcp/
 *.wav
+.claude/
