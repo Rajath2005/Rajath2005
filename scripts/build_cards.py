@@ -15,6 +15,7 @@ prefers-reduced-motion: no-preference.
 """
 from __future__ import annotations
 
+import base64
 from pathlib import Path
 
 from sheet import Sheet
@@ -259,7 +260,7 @@ def pipeline_sheet(mode: str, spec: dict) -> Sheet:
         s.text(spec["node"], RIGHT - nw / 2, ny + 23, 14, weight=600, anchor="m")
 
     # one full-width panel, four rows; the sheet number sits in the last row
-    s.title_block(LEFT, PANEL_Y, RIGHT - LEFT, spec["rows"], label_w=88, tag=(3, f"SHEET {spec['sheet']} / 03"))
+    s.title_block(LEFT, PANEL_Y, RIGHT - LEFT, spec["rows"], label_w=88, tag=(3, f"SHEET {spec['sheet']} / 04"))
 
     tick = tick_d(xs[4] + BW / 2 - 18 * K, BY + 12) if spec.get("tick") else None
     add_motion(s, xs, ay, spec["delay"], loop_d=loop_d, tick=tick)
@@ -324,6 +325,40 @@ AYUDOST = dict(
           ("Rev.", "2026-07-19")],
 )
 
+# ---- the portfolio card: a browser frame holding a real screenshot, no motion ----
+PORTFOLIO = dict(
+    sheet="04", title="rajathkiran.me", subtitle="Cloud Engineer (GCP) · AI / ML Builder · Full-Stack",
+    desc=("Drawing of the portfolio rajathkiran.me in a thin-line browser frame: a screenshot of its About page, "
+          "with a profile, a short biography and links to the resume, projects and write-ups."),
+    figures=[("5 sections", "About, Resume, Projects, Blog, Contact")],
+    rows=[("Stack", "HTML, CSS, JavaScript; hosted on Netlify"),
+          ("Contains", "projects · write-ups · resume"),
+          ("Team", "Rajath Kiran A"),
+          ("Rev.", "2026-11-29")],
+)
+
+
+def portfolio_sheet(mode: str, spec: dict) -> Sheet:
+    fy, bar = 104, 28                    # frame top, address strip height
+    fw = RIGHT - LEFT
+    ih = round((fw - 2) * 715 / 1100)    # screenshot height at frame width
+    fh = bar + ih + 1
+    py = fy + fh + 24
+    s = Sheet(mode, py + 4 * 22 + 24, spec["title"], spec["desc"])
+    s.text(spec["title"], LEFT, 50, 28, weight=600, tracking=-0.01)
+    s.text(spec["subtitle"], LEFT, 74, 14, "graphite")
+    fig, label = spec["figures"][0]
+    s.text(fig, RIGHT, 52, 32, "accent", weight=600, anchor="r")
+    s.text(label, RIGHT, 72, 12, "graphite", font="mono", anchor="r")
+    s.box(LEFT, fy, fw, fh)
+    s.leader(LEFT, fy + bar, RIGHT, fy + bar)
+    s.text("rajathkiran.me", LEFT + 12, fy + 18, 12, "graphite", font="mono")
+    shot = base64.b64encode((ROOT / "assets" / "source" / f"portfolio-{mode}.webp").read_bytes()).decode()
+    s.image(LEFT + 1, fy + bar + 0.5, fw - 2, ih, "data:image/webp;base64," + shot)
+    s.title_block(LEFT, py, fw, spec["rows"], label_w=88, tag=(3, "SHEET 04 / 04"))
+    return s
+
+
 CARDS = {"copd": COPD, "shramik": SHRAMIK, "ayudost": AYUDOST}
 
 if __name__ == "__main__":
@@ -332,3 +367,7 @@ if __name__ == "__main__":
             out = OUT / f"card-{name}-{mode}.svg"
             out.write_text(pipeline_sheet(mode, spec).svg(), encoding="utf-8")
             print(f"{out.relative_to(ROOT)}  {out.stat().st_size / 1024:.1f} KB")
+    for mode in MODES:
+        out = OUT / f"card-portfolio-{mode}.svg"
+        out.write_text(portfolio_sheet(mode, PORTFOLIO).svg(), encoding="utf-8")
+        print(f"{out.relative_to(ROOT)}  {out.stat().st_size / 1024:.1f} KB")

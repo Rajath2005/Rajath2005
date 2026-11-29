@@ -7,6 +7,8 @@
 
 I build ML and full-stack systems — currently screening COPD from lung sounds.
 
+**[rajathkiran.me →](https://rajathkiran.me)** · [Resume](https://rajathkiran.me/assets/resumes/Rajath_Kiran_A_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/rajath-kiran/)
+
 <sub>12.76° N, 75.20° E — Puttur, Karnataka · Lung sound of a COPD patient (expiratory wheeze), KAUH dataset, 10.4 s</sub>
 
 ## Selected work
@@ -38,15 +40,20 @@ I build ML and full-stack systems — currently screening COPD from lung sounds.
 
 [Repository](https://github.com/Rajath2005/AyuDostAI) · [Live demo](https://ayudost-chatbot.onrender.com)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-portfolio-dark.svg">
+  <img alt="Drawing of the portfolio rajathkiran.me in a thin-line browser frame: a screenshot of its About page, with a profile, a short biography and links to the resume, projects and write-ups." src="assets/card-portfolio-light.svg" width="830">
+</picture>
+
+**rajathkiran.me** — my portfolio: project write-ups, a blog and my resume.
+
+[Visit](https://rajathkiran.me) · [Repository](https://github.com/Rajath2005/rajathkiran.me)
+
 ## More work
 
 **code-review-env** — an OpenEnv reinforcement-learning environment where AI agents practice Python code review and are scored after every step. Deployed on Hugging Face Spaces.
 
 [Space](https://huggingface.co/spaces/BugHunter28/code-review-env) · [Repository](https://github.com/Rajath2005/code-review-env)
-
-**rajathkiran.me** — my portfolio, with project write-ups and a resume.
-
-[Visit](https://rajathkiran.me)
 
 - [hiver-ai-support-agent](https://github.com/Rajath2005/hiver-ai-support-agent) — triages airline support tweets and drafts grounded replies. Intent accuracy 46.5% against a 35% baseline; the leaked first-pass scores stay in the report.
 - [WebSentinel](https://github.com/Rajath2005/WebSentinel) — scans a website with 9 concurrent security checks and grades it A+ to F.

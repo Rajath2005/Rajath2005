@@ -42,6 +42,7 @@ class Sheet:
         self.grey: list[str] = []           # graphite strokes (leaders, dimensions)
         self.hair: list[str] = []           # rule-colour strokes (title block dividers)
         self.tiles = defaultdict(list)      # opacity -> small filled rects
+        self.images: list[str] = []         # embedded raster images (data URIs)
         self.overlays: list[str] = []       # moving parts, drawn last, hidden by default
         self.base_css: list[str] = []       # default (static) states of overlays
         self.motion_css: list[str] = []     # only applied when motion is allowed
@@ -115,6 +116,9 @@ class Sheet:
         self.hair.append("".join(divs))
         return h
 
+    def image(self, x, y, w, h, data_uri: str):
+        self.images.append(f'<image x="{_n(x)}" y="{_n(y)}" width="{_n(w)}" height="{_n(h)}" preserveAspectRatio="xMidYMid slice" href="{data_uri}"/>')
+
     # ---- motion -------------------------------------------------------------
     def overlay(self, svg: str):
         self.overlays.append(svg)
@@ -131,6 +135,7 @@ class Sheet:
             out.append(f'<path d="{"".join(self.boxes)}" fill="{c["sheet"]}" stroke="{c["ink"]}" stroke-width="1"/>')
         for op, ds in sorted(self.tiles.items()):
             out.append(f'<path d="{"".join(ds)}" fill="{c["ink"]}" fill-opacity="{op}"/>')
+        out.extend(self.images)
         if self.hair:
             out.append(f'<path d="{"".join(self.hair)}" stroke="{c["rule"]}" stroke-width="1" fill="none"/>')
         if self.grey:
