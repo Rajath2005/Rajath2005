@@ -1,345 +1,73 @@
-<div align="center">
+<sub>Issue 2026.11 · Final year, VCET</sub>
 
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║            CINEMATIC HEADER — 3-ZONE LAYOUT WITH AVATAR            ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Rajath, ರಜತ್. A line traced from a recording of lung sound from a COPD patient (expiratory wheeze); the smooth swells are breaths and the small spikes are wheeze. A small dot travels along it in time with the recording." src="assets/header-light.svg" width="830">
+</picture>
 
-<a href="https://rajathkiran.me">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/header-banner.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/header-banner.svg">
-    <img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/header-banner.svg" width="100%" alt="Rajath Kiran A — Full Stack Developer, Cloud Engineer, and Open Source contributor from Puttur, India. React, Node.js, Next.js, Google Cloud Platform, MySQL."/>
-  </picture>
-</a>
+I build ML and full-stack systems — currently screening COPD from lung sounds.
 
-<!-- Typing Animation -->
-<a href="https://rajathkiran.me">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1400&color=39FF14&center=true&vCenter=true&width=750&height=38&lines=✨+Building+products+that+solve+real+problems;🏆+2×+VTU+Rank+%231+%7C+50%2B+Google+Cloud+Badges;💻+React+·+Node.js+·+Next.js+·+GCP+·+MySQL;🧠+LangChain+%26+LLM+Integration+Explorer;🌍+Open+for+Internships+%26+Collaborations" alt="Rajath Kiran A — Full Stack Developer specializing in React, Node.js, Google Cloud, and AI-powered applications"/>
-</a>
+<sub>12.76° N, 75.20° E — Puttur, Karnataka · Lung sound of a COPD patient (expiratory wheeze), KAUH dataset, 10.4 s</sub>
 
-<br/>
+## Selected work
 
-<!-- Metrics strip -->
-<a href="https://github.com/Rajath2005"><img src="https://komarev.com/ghpvc/?username=Rajath2005&label=Profile+Views&color=39FF14&style=flat&labelColor=0D1117" alt="Profile views — Rajath Kiran A GitHub profile"/></a>
-<a href="https://github.com/Rajath2005?tab=followers"><img src="https://img.shields.io/github/followers/Rajath2005?label=Followers&style=flat&color=39FF14&labelColor=0D1117&logo=github" alt="GitHub followers count — Rajath Kiran A"/></a>
-<img src="https://img.shields.io/github/stars/Rajath2005?affiliations=OWNER&label=Total+Stars&style=flat&color=FFD700&labelColor=0D1117&logo=github" alt="Total GitHub stars — Rajath Kiran A repositories"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-copd-dark.svg">
+  <img alt="Drawing of the COPD-EFF pipeline: a lung-sound recording is resampled to 16 kHz and cut to a 5 second clip, turned into a 128 by 157 log-Mel spectrogram, passed through a frozen EfficientNetB0, a bidirectional LSTM with 4-head attention, and scored as a COPD probability that the SHWASA research interface displays through an Express API. Held-out patients: 87.73 percent accuracy, ROC-AUC 0.9313. In motion, a pulse travels along the pipeline from box to box." src="assets/card-copd-light.svg" width="830">
+</picture>
 
-</div>
+**COPD-EFF + SHWASA** — screens for COPD from a recording of lung sounds: 87.73% accuracy and 0.9313 ROC-AUC on held-out patients. Model: team project (Sanath K, Rithesh, Sheethal D Rai, me) · SHWASA research UI: built by me.
 
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
+[Model](https://github.com/Sanath00007/COPD-EFF) · [SHWASA](https://github.com/Rajath2005/SHWASA) · [Live demo](https://shwasa.vercel.app)
 
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║              SPLIT-PANEL ABOUT — TERMINAL + SKILL BARS             ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-shramik-dark.svg">
+  <img alt="Drawing of the Shramik-Nyay flow: a worker speaks a wage complaint in Hindi, Kannada or English; speech to text (Gnani Prisma) transcribes it; the app collects the claim one question at a time; statutory wage rules are checked; a section 45 Form A claim is produced as a PDF and a JSON draft. A summary is read back to the worker (Gnani Timbre). In motion, a pulse travels along the flow and dashes drift along the read-back loop." src="assets/card-shramik-light.svg" width="830">
+</picture>
 
-<div align="center">
+**Shramik-Nyay** — helps India's unorganized workers report unpaid wages. They speak the complaint in Hindi, Kannada or English; it checks the wage rules and drafts the Form A claim. Built for the Gnani AI Great Indian AI Internship Challenge.
 
-<a href="https://rajathkiran.me">
-  <img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/about-card.svg" width="92%" alt="Rajath Kiran A — Full Stack Developer and Cloud Engineer. B.E. Computer Science at VCET Puttur VTU. Stack: React, Node.js, Next.js, GCP, MySQL. Achievements: 2× VTU Rank #1, 50+ Google Cloud badges, NPTEL certified. Building AI-powered healthcare and smart city applications."/>
-</a>
+[Live demo](https://shramik.rajathkiran.me/) · [Demo video, 5:45](https://youtu.be/op_39wYFikk)
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-ayudost-dark.svg">
+  <img alt="Drawing of AyuDost's retrieval pipeline in its Gyaan mode: a domain check refuses off-topic questions; the query is rewritten and embedded; Pinecone vector search and MongoDB keyword search run together; Gemini 2.5 answers from the ranked context; a hallucination check and a final polish produce the reply. Ten steps in all. In motion, a pulse travels along the pipeline and the check mark draws itself when it reaches the last step." src="assets/card-ayudost-light.svg" width="830">
+</picture>
 
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
+**AyuDost** — an Ayurvedic wellness companion. Each question goes through a 10-step retrieval pipeline, including a hallucination check, before Gemini's answer reaches the user.
 
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                    SKILLS ORBIT — THE WOW FACTOR                   ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
+[Repository](https://github.com/Rajath2005/AyuDostAI) · [Live demo](https://ayudost-chatbot.onrender.com)
 
-<div align="center">
+## More work
 
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/skills-orbit.svg" width="85%" alt="Rajath Kiran A interactive skills orbit diagram — 3 rotating rings showing Frontend (React, Next.js, TypeScript, Tailwind), Backend (Node.js, Python, Java, Express, Firebase), and Cloud+Tools (Google Cloud, Docker, Git, MySQL/PostgreSQL) technologies"/>
+**code-review-env** — an OpenEnv reinforcement-learning environment where AI agents practice Python code review and are scored after every step. Deployed on Hugging Face Spaces.
 
-</div>
+[Space](https://huggingface.co/spaces/BugHunter28/code-review-env) · [Repository](https://github.com/Rajath2005/code-review-env)
 
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
+**rajathkiran.me** — my portfolio, with project write-ups and a resume.
 
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                          TECH ARSENAL                              ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
+[Visit](https://rajathkiran.me)
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/section-tech.svg" width="100%" alt="Tech Arsenal section"/>
-<br/><br/>
+- [hiver-ai-support-agent](https://github.com/Rajath2005/hiver-ai-support-agent) — triages airline support tweets and drafts grounded replies. Intent accuracy 46.5% against a 35% baseline; the leaked first-pass scores stay in the report.
+- [WebSentinel](https://github.com/Rajath2005/WebSentinel) — scans a website with 9 concurrent security checks and grades it A+ to F.
+- [Englisho](https://github.com/Rajath2005/Englisho.io) — English dictionary with audio pronunciation and search history. 1st place at IEEE Mangalore I²Connect 2023. [Live](https://englisho.netlify.app)
+- [SmartCityApp](https://github.com/Rajath2005/SmartCityApp) — Java console app for exploring city attractions, with user and admin roles.
+- [PutturBus](https://github.com/Rajath2005/PutturBus) — KSRTC bus routes and timings for Puttur. [Live](https://putturbus.netlify.app)
 
-<details open>
-<summary><b>🗣 Languages</b></summary>
-<br/>
+[All projects →](https://github.com/Rajath2005?tab=repositories)
 
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white&labelColor=0D1117" alt="C programming language"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white&labelColor=0D1117" alt="C++ programming language"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0D1117" alt="Java programming language"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0D1117" alt="Python programming language"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0D1117" alt="JavaScript programming language"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0D1117" alt="TypeScript programming language"/>
+## Now
 
-</details>
+Building [Google Cloud Intelligence Center](https://cloud.rajathkiran.me), a dashboard of my Google Cloud Skills Boost journey.
 
-<details>
-<summary><b>🎨 Frontend</b></summary>
-<br/>
+Updating [Shramik-Nyay](https://shramik.rajathkiran.me/).
 
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0D1117" alt="React.js framework"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white&labelColor=0D1117" alt="Next.js framework"/>
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0D1117" alt="Tailwind CSS framework"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=0D1117" alt="Bootstrap CSS framework"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0D1117" alt="HTML5 markup language"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0D1117" alt="CSS3 styling language"/>
+## Recognition
 
-</details>
+1st, IEEE Mangalore I²Connect 2023 (Englisho) · 2× VTU Topper, Code360 30-Day Challenge · Google Cloud Arcade Silver League · CGPA 8.8
 
-<details>
-<summary><b>⚙️ Backend & Databases</b></summary>
-<br/>
+## Contact
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white&labelColor=0D1117" alt="Node.js runtime"/>
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white&labelColor=0D1117" alt="Express.js framework"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black&labelColor=0D1117" alt="Google Firebase backend"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=0D1117" alt="MySQL relational database"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0D1117" alt="PostgreSQL relational database"/>
+[rajathkiran.me](https://rajathkiran.me) · [LinkedIn](https://www.linkedin.com/in/rajath-kiran/) · [rajathajeru@gmail.com](mailto:rajathajeru@gmail.com)
 
-</details>
-
-<details>
-<summary><b>☁️ Cloud & DevOps</b></summary>
-<br/>
-
-<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white&labelColor=0D1117" alt="Google Cloud Platform cloud services"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0D1117" alt="Docker containerization platform"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117" alt="Git version control system"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub code hosting platform"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white&labelColor=0D1117" alt="Visual Studio Code editor"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black&labelColor=0D1117" alt="Linux operating system"/>
-
-</details>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                       FEATURED PROJECTS                            ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/section-projects.svg" width="100%" alt="Featured Projects section"/>
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 [MediQ.io](https://github.com/Rajath2005/mediq.io)
-> AI-powered healthcare platform connecting patients with hospitals — smart appointments, health records, and intelligent diagnostic tools.
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/>
-
-<a href="https://github.com/Rajath2005/mediq.io"><img src="https://img.shields.io/github/stars/Rajath2005/mediq.io?style=flat-square&color=FFD700&labelColor=0D1117" alt="MediQ.io GitHub stars"/></a> <a href="https://github.com/Rajath2005/mediq.io"><img src="https://img.shields.io/github/last-commit/Rajath2005/mediq.io?style=flat-square&color=39FF14&labelColor=0D1117" alt="MediQ.io last commit date"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🏙️ [SmartCityApp](https://github.com/Rajath2005/SmartCityApp)
-> Console-based Java application to explore, search & manage city attractions with role-based access for Users & Admins.
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/OOP-00599C?style=flat-square" alt="OOP Design Patterns"/>
-
-<a href="https://github.com/Rajath2005/SmartCityApp"><img src="https://img.shields.io/github/stars/Rajath2005/SmartCityApp?style=flat-square&color=FFD700&labelColor=0D1117" alt="SmartCityApp stars"/></a> <a href="https://github.com/Rajath2005/SmartCityApp"><img src="https://img.shields.io/github/last-commit/Rajath2005/SmartCityApp?style=flat-square&color=39FF14&labelColor=0D1117" alt="SmartCityApp last commit"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🫁 [COPD Predictor](https://github.com/Rajath2005/COPD)
-> ML-powered COPD (Chronic Obstructive Pulmonary Disease) prediction and analysis — early detection using patient data patterns.
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="Machine Learning"/>
-
-<a href="https://github.com/Rajath2005/COPD"><img src="https://img.shields.io/github/stars/Rajath2005/COPD?style=flat-square&color=FFD700&labelColor=0D1117" alt="COPD project stars"/></a> <a href="https://github.com/Rajath2005/COPD"><img src="https://img.shields.io/github/last-commit/Rajath2005/COPD?style=flat-square&color=39FF14&labelColor=0D1117" alt="COPD last commit"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 📚 [Englisho.io](https://github.com/Rajath2005/Englisho.io)
-> Interactive English dictionary web app with instant search, audio pronunciation, etymology, and search history persistence.
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/> <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="REST API"/>
-
-<a href="https://github.com/Rajath2005/Englisho.io"><img src="https://img.shields.io/github/stars/Rajath2005/Englisho.io?style=flat-square&color=FFD700&labelColor=0D1117" alt="Englisho.io stars"/></a> <a href="https://github.com/Rajath2005/Englisho.io"><img src="https://img.shields.io/github/last-commit/Rajath2005/Englisho.io?style=flat-square&color=39FF14&labelColor=0D1117" alt="Englisho.io last commit"/></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 [rajathkiran.me](https://github.com/Rajath2005/rajathkiran.me)
-> Personal portfolio — dark-themed UI with smooth CSS animations, project showcase, and contact integration.
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-
-<a href="https://github.com/Rajath2005/rajathkiran.me"><img src="https://img.shields.io/github/stars/Rajath2005/rajathkiran.me?style=flat-square&color=FFD700&labelColor=0D1117" alt="Portfolio stars"/></a> <a href="https://github.com/Rajath2005/rajathkiran.me"><img src="https://img.shields.io/github/last-commit/Rajath2005/rajathkiran.me?style=flat-square&color=39FF14&labelColor=0D1117" alt="Portfolio last commit"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔍 [Code Review Env](https://github.com/Rajath2005/code-review-env)
-> Automated code review environment with GitHub Actions workflows for streamlined PR analysis and quality gates.
-
-<img src="https://img.shields.io/badge/DevTools-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub DevTools"/> <img src="https://img.shields.io/badge/Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions automation"/>
-
-<a href="https://github.com/Rajath2005/code-review-env"><img src="https://img.shields.io/github/stars/Rajath2005/code-review-env?style=flat-square&color=FFD700&labelColor=0D1117" alt="Code review env stars"/></a> <a href="https://github.com/Rajath2005/code-review-env"><img src="https://img.shields.io/github/last-commit/Rajath2005/code-review-env?style=flat-square&color=39FF14&labelColor=0D1117" alt="Code review env last commit"/></a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/Rajath2005?tab=repositories&sort=stargazers">
-  <img src="https://img.shields.io/badge/Explore_All_Repositories_→-39FF14?style=for-the-badge&logo=github&logoColor=0D1117" alt="View all Rajath Kiran A GitHub repositories"/>
-</a>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                       GITHUB ANALYTICS                             ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/section-stats.svg" width="100%" alt="GitHub Analytics section"/>
-<br/><br/>
-
-<table width="100%">
-  <tr>
-    <td width="33%" align="center">
-      <b>🔥 GitHub Streak</b><br/><br/>
-      <img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/streak-stats.svg" width="100%" alt="Rajath Kiran A GitHub streak stats — current streak, longest streak, total contributions since joining"/>
-    </td>
-    <td width="33%" align="center">
-      <b>🧊 3D Contribution Calendar</b><br/><br/>
-      <picture>
-        <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/metrics-isocalendar.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/metrics-isocalendar.svg">
-        <img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/metrics-isocalendar.svg" width="100%" alt="Rajath Kiran A isometric 3D GitHub contribution calendar"/>
-      </picture>
-    </td>
-    <td width="33%" align="center">
-      <b>🐍 Contribution Snake</b><br/><br/>
-      <picture>
-        <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/snake-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/snake-light.svg">
-        <img alt="Rajath Kiran A GitHub contribution graph eaten by an animated snake" src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/snake-dark.svg" width="100%"/>
-      </picture>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                   ACHIEVEMENTS & COMPETITIVE CODING                ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-
-### 🏆 Achievements & Competitive Coding
-
-<table>
-<tr>
-<td align="center" width="33%">
-
-**🥇 2× VTU Rank #1**<br/>
-<sub>Code360 30-Day Challenge</sub><br/>
-<sub>Ranked **#1 among all VTU students** — twice</sub><br/><br/>
-<a href="https://www.naukri.com/code360/profile/rajathajeru"><img src="https://img.shields.io/badge/Code360-2×_VTU_Rank_%231-FF6B35?style=flat-square&logo=codingninjas&logoColor=white&labelColor=0D1117" alt="Rajath Kiran Code360 profile — 2x VTU Rank 1"/></a>
-
-</td>
-<td align="center" width="33%">
-
-**☁️ 50+ Cloud Badges**<br/>
-<sub>Google Cloud Arcade Program</sub><br/>
-<sub>Cloud · GenAI · DevOps · Kubernetes & more</sub><br/><br/>
-<a href="https://www.skills.google/public_profiles/09886862-52b8-44a4-86a5-9559a3952dd0"><img src="https://img.shields.io/badge/Google_Cloud-50%2B_Badges-4285F4?style=flat-square&logo=google-cloud&logoColor=white&labelColor=0D1117" alt="Rajath Kiran Google Cloud 50+ skills badges"/></a>
-
-</td>
-<td align="center" width="33%">
-
-**📜 NPTEL Certified**<br/>
-<sub>Joy of Computing — Python</sub><br/>
-<sub>IIT Madras · Hands-on problem solving</sub><br/><br/>
-<a href="https://github.com/Rajath2005/joy-of-computing-python"><img src="https://img.shields.io/badge/NPTEL-IIT_Madras_Certified-00529B?style=flat-square&logo=coursera&logoColor=white&labelColor=0D1117" alt="NPTEL Joy of Computing Python certificate — IIT Madras"/></a>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-
-
-<a href="https://leetcode.com/u/rajath2005/"><img src="https://img.shields.io/badge/LeetCode-@rajath2005-FFA116?style=flat-square&logo=leetcode&logoColor=black&labelColor=0D1117" alt="LeetCode profile @rajath2005"/></a>&nbsp;
-<a href="https://www.naukri.com/code360/profile/rajathajeru"><img src="https://img.shields.io/badge/Code360-2×_VTU_Rank_%231-FF6B35?style=flat-square&logo=codingninjas&logoColor=white&labelColor=0D1117" alt="Code360 profile — 2× VTU Rank #1"/></a>&nbsp;
-<a href="https://www.hackerrank.com/@rajathajeru"><img src="https://img.shields.io/badge/HackerRank-@rajathajeru-2EC866?style=flat-square&logo=hackerrank&logoColor=white&labelColor=0D1117" alt="HackerRank profile @rajathajeru"/></a>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/line-divider.svg" width="100%" alt=""/>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                           CONNECT                                  ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<div align="center">
-
-### 🌐 Let's Connect
-
-<a href="https://rajathkiran.me"><img src="https://img.shields.io/badge/Portfolio-rajathkiran.me-39FF14?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0D1117" alt="Rajath Kiran A portfolio website rajathkiran.me"/></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/rajath-kiran/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="Rajath Kiran A LinkedIn profile"/></a>
-&nbsp;
-<a href="mailto:rajathajeru@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email Rajath Kiran A at rajathajeru@gmail.com"/></a>
-
-<br/><br/>
-
-<a href="https://x.com/rajathajeru"><img src="https://img.shields.io/badge/@rajathajeru-000000?style=flat-square&logo=x&logoColor=white" alt="Rajath Kiran A on X (Twitter) @rajathajeru"/></a>&nbsp;
-<a href="https://rajathpersonal28com.wordpress.com/"><img src="https://img.shields.io/badge/Blog-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="Rajath Kiran A WordPress blog"/></a>&nbsp;
-<a href="https://medium.com/@arajath5463"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Rajath Kiran A Medium articles"/></a>
-
-<br/><br/>
-
-```
-💼 Open to: Internships · Full-time · Freelance · Open Source
-📍 Puttur, Mangalore, India — Available remotely worldwide
-⚡ Response time: < 24 hours
-```
-
-</div>
-
-<!-- ╔══════════════════════════════════════════════════════════════════════╗ -->
-<!-- ║                           FOOTER                                   ║ -->
-<!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
-
-<img src="https://raw.githubusercontent.com/Rajath2005/Rajath2005/main/assets/wave-footer.svg" width="100%" alt="Animated wave footer — crafted with passion and precision by Rajath Kiran A"/>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Random inspirational developer quote"/>
-
-<br/><br/>
-
-<sub>
-  Crafted with <code>passion + precision</code> by <b><a href="https://rajathkiran.me">Rajath Kiran A</a></b> 🇮🇳
-  <br/>
-  <i>"All learning should be interesting and enjoyable."</i>
-  <br/><br/>
-  Last updated: <img src="https://img.shields.io/badge/July-2026-39FF14?style=flat&labelColor=0D1117" alt="Last updated July 2026"/>
-</sub>
-
-</div>
+[One-page summary for recruiters](recruiter.md)
